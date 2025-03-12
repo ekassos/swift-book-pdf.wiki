@@ -34,4 +34,4 @@ For immediate help type H <return>.
 l.172 ...moji{Apple Color Emoji}[Renderer=Harfbuzz]
 ```
 
-In both cases, one of the [required fonts](https://github.com/ekassos/swift-book-pdf?tab=readme-ov-file#requirements), `Menlo` or `Apple Color Emoji`, is not accessible by LuaTeX. See [[If you see an error that a font is not accessible by LuaTeX|if-you-see-an-error-that-a-font-is-not-accessible-by-luatex]].
+In both cases, one of the [required fonts](https://github.com/ekassos/swift-book-pdf?tab=readme-ov-file#requirements), `Menlo` or `Apple Color Emoji`, is not accessible by LuaTeX. See [If you see an error that a font is not accessible by LuaTeX](#if-you-see-an-error-that-a-font-is-not-accessible-by-luatex).
