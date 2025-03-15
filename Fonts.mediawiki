@@ -1,0 +1,17 @@
+__NOTOC__
+== Which fonts does SwiftBookPDF need to run? ==
+
+SwiftBookPDF requires a set of fonts to successfully complete the typeset of ''The Swift Programming Language'' book. To learn how to make your fonts accessible to LuaTeX, see [https://github.com/ekassos/swift-book-pdf/wiki/How-do-I-make-my-fonts-available-to-LuaTeX%3F this article].
+
+=== v1.1 or earlier ===
+SwiftBookPDF requires that the following fonts be accessible by LuaTeX:
+* Apple Color Emoji
+* Arial Unicode MS
+* Helvetica Neue
+* Helvetica Neue Bold
+* Menlo
+* [https://developer.apple.com/fonts/ SF Compact Display]
+
+These fonts should come preinstalled in recent versions of macOS, except for SF Compact Display, which must be downloaded separately from the [https://developer.apple.com/fonts/ Apple Developer website].
+
+<references />
