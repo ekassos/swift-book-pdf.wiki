@@ -2,7 +2,7 @@
 
 Starting in [v1.0.2](https://github.com/ekassos/swift-book-pdf/releases/tag/v1.0.2), swift-book-pdf will warn you if LuaTeX can’t find one of the required fonts for typesetting. See [this article](https://github.com/ekassos/swift-book-pdf/wiki/Fonts) for an overview of required fonts.
 
-## If SwiftBookPDF hangs on a log line containing a font name
+## If swift-book-pdf hangs on a log line containing a font name
 
 If you’re using [v1.0.1](https://github.com/ekassos/swift-book-pdf/releases/tag/v1.0.1) or earlier, typesetting logs may hang shortly after swift-book-pdf starts creating your PDF document.
 
