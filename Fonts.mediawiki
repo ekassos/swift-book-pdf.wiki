@@ -1,7 +1,7 @@
 __NOTOC__
 == Which fonts does swift-book-pdf need to run? ==
 
-swift-book-pdf requires a set of fonts to successfully complete the typeset of ''The Swift Programming Language'' book. To learn how to make your fonts accessible to LuaTeX, see [https://github.com/ekassos/swift-book-pdf/wiki/How-do-I-make-my-fonts-available-to-LuaTeX%3F this article].
+swift-book-pdf requires a set of fonts to typeset ''The Swift Programming Language'' book. To learn how to make your fonts accessible to LuaTeX, see [https://github.com/ekassos/swift-book-pdf/wiki/How-do-I-make-my-fonts-available-to-LuaTeX%3F this article].
 
 === v1.1 or earlier ===
 swift-book-pdf requires that the following fonts be accessible by LuaTeX:
