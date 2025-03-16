@@ -1,7 +1,27 @@
 __NOTOC__
 == Which fonts does swift-book-pdf need to run? ==
 
-swift-book-pdf requires a set of fonts to typeset ''The Swift Programming Language'' book. To learn how to make your fonts accessible to LuaTeX, see [https://github.com/ekassos/swift-book-pdf/wiki/How-do-I-make-my-fonts-available-to-LuaTeX%3F this article].
+swift-book-pdf requires a set of fonts to typeset ''The Swift Programming Language'' book. To learn how to make your fonts accessible by LuaTeX, see [https://github.com/ekassos/swift-book-pdf/wiki/How-do-I-make-my-fonts-available-to-LuaTeX%3F this article].
+
+=== v1.2 or later ===
+Starting with swift-book-pdf v1.2 and later, swift-book-pdf offers more flexibility with many default font options. Make sure that at least one font from each of the following categories is available to LuaTeX:
+* '''Main Font:''' Helvetica Neue, Helvetica, SF Pro, Arial, Segoe UI, Liberation Sans, DejaVu Sans
+* '''Unicode Font<ref>Adds support for the following characters: 你, 好, 世, 界, 한, ᄒ, ᅡ, ᆫ, 안, 녕, 三, 一, 二, 三, 四, 三, which are not supported by the Main Font.</ref>:''' Arial Unicode MS, Noto Sans CJK, Noto Serif CJK
+* '''Mono Font:''' Menlo, SF Mono, Courier, Monaco, Consolas, Courier New, DejaVu Sans Mono, Ubuntu Mono
+* '''Emoji Font:''' Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji
+* '''Header & Footer Font:''' SF Compact Display, SF Pro Display, SF Compact, SF Pro, Helvetica Neue, Helvetica, SF Pro, Arial, Segoe UI, Liberation Sans, DejaVu Sans
+
+==== Specify your own fonts ====
+Starting with swift-book-pdf v1.2 and later, you can choose custom fonts for use in typesetting, instead of the default options. If you don’t have access to any of the predefined fonts in a font category, or want to specify your own fonts, use the following CLI options to provide swift-book-pdf with the font name to use for a font category:
+* <code>--main</code>
+* <code>--unicode</code>
+* <code>-—mono</code>
+* <code>—-emoji</code>
+* <code>-—header-footer</code>
+
+swift-book-pdf will confirm that your custom fonts are available to LuaTeX before typesetting. To learn how to make your custom fonts accessible by LuaTeX, see [https://github.com/ekassos/swift-book-pdf/wiki/How-do-I-make-my-fonts-available-to-LuaTeX%3F this article].
+
+----
 
 === v1.1 or earlier ===
 swift-book-pdf requires that the following fonts be accessible by LuaTeX:
