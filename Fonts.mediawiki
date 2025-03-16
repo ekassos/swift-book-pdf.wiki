@@ -13,7 +13,7 @@ Starting with swift-book-pdf v1.2 and later, swift-book-pdf offers more flexibil
 
 swift-book-pdf will check if fonts are available for typesetting in the order shown above.
 
-==== Specify your own fonts ====
+==== Specify your preferred fonts ====
 Starting with swift-book-pdf v1.2 and later, you can choose custom fonts for use in typesetting, instead of the default options. If you don’t have access to any of the predefined fonts in a font category, or want to specify your own fonts, use the following CLI options to provide swift-book-pdf with the font name to use for a font category:
 * <code>--main</code>
 * <code>--unicode</code>
