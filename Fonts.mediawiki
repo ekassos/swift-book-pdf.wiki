@@ -4,14 +4,14 @@ __NOTOC__
 swift-book-pdf requires a set of fonts to typeset ''The Swift Programming Language'' book. To learn how to make your fonts accessible by LuaTeX, see [https://github.com/ekassos/swift-book-pdf/wiki/How-do-I-make-my-fonts-available-to-LuaTeX%3F this article].
 
 === v1.2 or later ===
-Starting with v1.2 and later, swift-book-pdf offers more flexibility with many default font options. Make sure that at least one font from each of the following categories is available to LuaTeX, or [https://github.com/ekassos/swift-book-pdf/wiki/Fonts/_edit#specify-your-preferred-fonts specify a custom font]:
+Starting with v1.2 and later, swift-book-pdf offers more flexibility with many default font options. Make sure that at least one font from each of the following categories is available to LuaTeX, or [https://github.com/ekassos/swift-book-pdf/wiki/Fonts#specify-your-preferred-fonts specify a custom font]:
 {| class="wikitable"
 |-
 ! !! v1.2 !! v1.3 and later
 |-
 | '''Main Font:''' || |colspan="2"| Helvetica Neue, Helvetica, SF Pro, Arial, Segoe UI, Liberation Sans, DejaVu Sans
 |-
-| '''Unicode Font<ref>Adds support for non-letter glyphs like ''Superscript Minus'' (⁻) and additional non-latin glyphs like 你, ᄒ, 三, which are not supported by the Main Font.<br />'''Note:''' Fonts Noto Sans CJK and Noto Serif CJK do not support the entire range of Unicode characters required for typesetting, and have been removed from the default fonts list in v1.3 and later.</ref>:''' || Arial Unicode MS, Noto Sans CJK, Noto Serif CJK || Arial Unicode MS; or [https://github.com/ekassos/swift-book-pdf/wiki/Fonts/_edit#specify-your-preferred-fonts specify multiple custom fonts]
+| '''Unicode Font<ref>Adds support for non-letter glyphs like ''Superscript Minus'' (⁻) and additional non-latin glyphs like 你, ᄒ, 三, which are not supported by the Main Font.<br />'''Note:''' Fonts Noto Sans CJK and Noto Serif CJK do not support the entire range of Unicode characters required for typesetting, and have been removed from the default fonts list in v1.3 and later.</ref>:''' || Arial Unicode MS, Noto Sans CJK, Noto Serif CJK || Arial Unicode MS; or [https://github.com/ekassos/swift-book-pdf/wiki/Fonts#specify-your-preferred-fonts specify multiple custom fonts]
 |-
 | '''Mono Font:''' || Menlo, SF Mono, Courier, Monaco, Consolas, Courier New, DejaVu Sans Mono, Ubuntu Mono || Menlo, SF Mono, Monaco, Consolas, DejaVu Sans Mono, Ubuntu Mono, Courier New
 |-
