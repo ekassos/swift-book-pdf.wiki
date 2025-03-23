@@ -12,7 +12,7 @@ Starting with v1.2 and later, swift-book-pdf offers more flexibility with many d
 |-
 | '''Main Font:''' || |colspan="2"| Helvetica Neue, Helvetica, SF Pro, Arial, Segoe UI, Liberation Sans, DejaVu Sans
 |-
-| '''Unicode Font<ref>Adds support for non-letter glyphs like ''Superscript Minus'' (⁻) and additional non-latin glyphs like 你, ᄒ, 三, which are not supported by the Main Font.<br />'''Note:''' Fonts Noto Sans CJK and Noto Serif CJK do not support the entire range of Unicode characters required for typesetting, and have been removed from the default fonts list in v1.3 and later.</ref>:''' || Arial Unicode MS, Noto Sans CJK, Noto Serif CJK || Arial Unicode MS<br />'''Note:''' If you don’t have access to Arial Unicode MS, download and [https://github.com/ekassos/swift-book-pdf/wiki/Fonts#specify-your-preferred-fonts specify] the following [https://fonts.google.com/noto Noto Sans font families]: <code>swift_book_pdf --unicode "Noto Sans" --unicode "Noto Sans SC" --unicode "Noto Sans KR" --unicode "Noto Sans Thai"</code>
+| '''Unicode Font<ref>Adds support for non-letter glyphs like ''Superscript Minus'' (⁻) and additional non-latin glyphs like 你, ᄒ, 三, which are not supported by the Main Font.<br />'''Note:''' Fonts Noto Sans CJK and Noto Serif CJK do not support the entire range of Unicode characters required for typesetting, and have been removed from the default fonts list in v1.3 and later.</ref>:''' || Arial Unicode MS, Noto Sans CJK, Noto Serif CJK || Arial Unicode MS<br />'''Note:''' If you don’t have access to Arial Unicode MS, you can download and [https://github.com/ekassos/swift-book-pdf/wiki/Fonts#specify-your-preferred-fonts specify] the following [https://fonts.google.com/noto Noto Sans font families]: <code>swift_book_pdf --unicode "Noto Sans" --unicode "Noto Sans SC" --unicode "Noto Sans KR" --unicode "Noto Sans Thai"</code>
 |-
 | '''Mono Font:''' || Menlo, SF Mono, Courier, Monaco, Consolas, Courier New, DejaVu Sans Mono, Ubuntu Mono || Menlo, SF Mono, Monaco, Consolas, DejaVu Sans Mono, Ubuntu Mono, Courier New
 |-
@@ -24,7 +24,7 @@ Starting with v1.2 and later, swift-book-pdf offers more flexibility with many d
 ==== Specify your preferred fonts ====
 Starting with swift-book-pdf v1.2 and later, you can choose custom fonts for use in typesetting, instead of the default options. If you don’t have access to any of the predefined fonts in a font category, or want to specify your own fonts, use the following CLI options to provide swift-book-pdf with the font name to use for a font category:
 * <code>--main</code>
-* <code>--unicode</code><br />'''Note:''' In v1.3 and later, you can specify multiple Unicode fonts. If you don’t have access to Arial Unicode MS, download and specify the following [https://fonts.google.com/noto Noto Sans font families]: <code>swift_book_pdf --unicode "Noto Sans" --unicode "Noto Sans SC" --unicode "Noto Sans KR" --unicode "Noto Sans Thai"</code>
+* <code>--unicode</code><br />'''Note:''' In v1.3 and later, you can specify multiple Unicode fonts. If you don’t have access to Arial Unicode MS, you can download and specify the following [https://fonts.google.com/noto Noto Sans font families]: <code>swift_book_pdf --unicode "Noto Sans" --unicode "Noto Sans SC" --unicode "Noto Sans KR" --unicode "Noto Sans Thai"</code>
 * <code>-—mono</code>
 * <code>—-emoji</code>
 * <code>-—header-footer</code>
