@@ -4,7 +4,7 @@ __NOTOC__
 swift-book-pdf requires a set of fonts to typeset ''The Swift Programming Language'' book. Learn how to [[How do I make my fonts available to LuaTeX?|make your fonts available to the typesetter]].
 
 Learn which fonts swift-book-pdf needs to run based on your installed version:
-* [[Fonts#v13-or-later|v1.3 or later]]
+* [[Fonts#v13-or-later|v1.3 or later]] — recommended
 * [[Fonts#v12|v1.2]]
 * [[Fonts#v11-or-earlier|v1.1 or earlier]]
 
