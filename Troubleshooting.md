@@ -1,14 +1,18 @@
-## If you see an error that LuaTeX can’t find a font
+## If you see an error that LuaTeX can’t find a font  &nbsp; ![Static Badge](https://img.shields.io/badge/v1.0.2_and_later-blue?style=flat)
 
-Starting in [v1.0.2](https://github.com/ekassos/swift-book-pdf/releases/tag/v1.0.2), swift-book-pdf will warn you if LuaTeX can’t find one of the required fonts for typesetting. See [this article](https://github.com/ekassos/swift-book-pdf/wiki/Fonts) for an overview of required fonts.
+swift-book-pdf will warn you if LuaTeX can’t find one of the required fonts for typesetting. Learn [which fonts are required to typeset the TSPL book](https://github.com/ekassos/swift-book-pdf/wiki/Fonts).
 
-## If you see an error that a font does not support some character
+## If you see an error that a font does not support some character  &nbsp; ![Static Badge](https://img.shields.io/badge/v1.2_and_later-blue?style=flat)
 
-Starting in [v1.2.0](https://github.com/ekassos/swift-book-pdf/releases/tag/v1.2.0), swift-book-pdf will warn you if a font does not support a typeset character based on the assigned font category. If you’re using a custom font, switch to a font that supports the unsupported character. If you’re using one of the default fonts supported by swift-book-pdf, [open a ticket](https://github.com/ekassos/swift-book-pdf/issues/new?template=01-font-bug-report.yaml) with details about the font you’re using and the character causing the issue.
+swift-book-pdf will warn you if a font does not support a typeset character based on the assigned font category. If you’re using a custom font, switch to a font that supports the unsupported character. 
 
-## If swift-book-pdf hangs on a log line containing a font name
+If you’re using one of the default fonts supported by swift-book-pdf, [open a ticket](https://github.com/ekassos/swift-book-pdf/issues/new?template=01-font-bug-report.yaml) with details about the font you’re using and the character causing the issue.
 
-If you’re using [v1.0.1](https://github.com/ekassos/swift-book-pdf/releases/tag/v1.0.1) or earlier, typesetting logs may hang shortly after swift-book-pdf starts creating your PDF document.
+<blockquote> <b>Deprecation Note</b> <br />Fonts <i>Noto Sans CJK</i> and <i>Noto Serif CJK</i> do not support the entire range of Unicode characters required for typesetting, and have been removed from the default fonts list in v1.3 and later. You might encounter typesetting errors if you do not specify another Unicode font with wider glyph support. <br /><br />Upgrade to v1.3 or later to <a href="https://github.com/ekassos/swift-book-pdf/wiki/Fonts#specify-your-preferred-fonts">specify multiple Unicode fonts</a>.</blockquote>
+
+## If swift-book-pdf hangs on a log line containing a font name &nbsp; ![Static Badge](https://img.shields.io/badge/v1.0_and_v1.0.1-blue?style=flat)
+
+Typesetting logs may hang shortly after swift-book-pdf starts creating your PDF document.
 
 <details>
 
@@ -33,4 +37,4 @@ l.172 ...moji{Apple Color Emoji}[Renderer=Harfbuzz]
 ```
 </details>
 
-This behavior indicates that one of the required fonts for typesetting is not accessible by LuaTeX. See [this article](https://github.com/ekassos/swift-book-pdf/wiki/Fonts) for more information.
+This behavior indicates that one of the required fonts for typesetting is not accessible by LuaTeX. Learn [which fonts are required for typesetting](https://github.com/ekassos/swift-book-pdf/wiki/Fonts) and how to [make your fonts available to the typesetter](https://github.com/ekassos/swift-book-pdf/wiki/How-do-I-make-my-fonts-available-to-LuaTeX%3F).
