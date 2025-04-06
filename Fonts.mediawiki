@@ -12,7 +12,7 @@ Learn which fonts swift-book-pdf needs to run based on your installed version:
 Starting with v1.3 and later, swift-book-pdf offers more flexibility with many default font options. Make sure that at least one font from each of the following categories is available to LuaTeX, or [[Fonts#specify-your-preferred-fonts|specify a custom font]]. swift-book-pdf will check if fonts are available for typesetting in the following order:
 
 * '''Main Font:''' Helvetica Neue, Helvetica, SF Pro, Arial, Segoe UI, Liberation Sans, DejaVu Sans
-* '''Unicode Font <sup>[[Fonts#ref1 | 1]]</sup> :''' Arial Unicode MS
+* '''Unicode Font <sup>[[Fonts#1 | 1]]</sup> :''' Arial Unicode MS
 :: <blockquote>'''Note'''<br/>If you don’t have access to Arial Unicode MS, you can download and [[Fonts#specify-your-preferred-fonts|specify]] the following [https://fonts.google.com/noto Noto Sans font families]:<br/><code>swift_book_pdf --unicode "Noto Sans" --unicode "Noto Sans SC" --unicode "Noto Sans KR" --unicode "Noto Sans Thai"</code></blockquote>
 * '''Mono Font:''' Menlo, SF Mono, Monaco, Consolas, DejaVu Sans Mono, Ubuntu Mono, Courier New
 * '''Emoji Font:''' Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji
@@ -25,7 +25,7 @@ Starting with v1.3 and later, swift-book-pdf offers more flexibility with many d
 Make sure that at least one font from each of the following categories is available to LuaTeX, or [[Fonts#specify-your-preferred-fonts|specify a custom font]]. swift-book-pdf will check if fonts are available for typesetting in the following order:
 
 * '''Main Font:''' Helvetica Neue, Helvetica, SF Pro, Arial, Segoe UI, Liberation Sans, DejaVu Sans
-* '''Unicode Font <sup>[[Fonts#ref1 | 1]]</sup> :''' Arial Unicode MS, <del>Noto Sans CJK</del><sup>*</sup>, <del>Noto Serif CJK</del><sup>*</sup>
+* '''Unicode Font <sup>[[Fonts#1 | 1]]</sup> :''' Arial Unicode MS, <del>Noto Sans CJK</del><sup>*</sup>, <del>Noto Serif CJK</del><sup>*</sup>
 :: <blockquote>'''<sup>*</sup>Deprecation Note''' <br />Fonts ''Noto Sans CJK'' and ''Noto Serif CJK'' do not support the entire range of Unicode characters required for typesetting, and have been removed from the default fonts list in v1.3 and later. You might encounter typesetting errors if you do not specify another Unicode font with wider glyph support. <br /><br />Upgrade to v1.3 or later to [[Fonts#specify-your-preferred-fonts|specify multiple Unicode fonts]].</blockquote>
 * '''Mono Font:''' Menlo, SF Mono, Courier, Monaco, Consolas, Courier New, DejaVu Sans Mono, Ubuntu Mono
 * '''Emoji Font:''' Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji
