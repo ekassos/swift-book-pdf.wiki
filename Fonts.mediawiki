@@ -44,8 +44,6 @@ swift-book-pdf requires that the following fonts be accessible by LuaTeX:
 
 These fonts should come preinstalled in recent versions of macOS, except for SF Compact Display, which must be downloaded separately from the [https://developer.apple.com/fonts/ Apple Developer website].
 
-----
-
 == Specify your preferred fonts ==
 Starting with v1.2 and later, you can choose custom fonts for use in typesetting, instead of the default options. If you don’t have access to any of the predefined fonts in a font category, or want to specify your own fonts, use the following CLI options to provide swift-book-pdf with the font name to use for a font category:
 * <code>--main</code>
