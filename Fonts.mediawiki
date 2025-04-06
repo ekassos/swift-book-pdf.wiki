@@ -4,9 +4,9 @@ __NOTOC__
 swift-book-pdf requires a set of fonts to typeset ''The Swift Programming Language'' book. Learn how to [https://github.com/ekassos/swift-book-pdf/wiki/How-do-I-make-my-fonts-available-to-LuaTeX%3F make your fonts available to the typesetter].
 
 Learn which fonts swift-book-pdf needs to run based on your installed version:
-* [https://github.com/ekassos/swift-book-pdf/wiki/Fonts#v1.3-or-later v1.3 or later]
-* [https://github.com/ekassos/swift-book-pdf/wiki/Fonts#v1.2 v1.2]
-* [https://github.com/ekassos/swift-book-pdf/wiki/Fonts#v1.1-or-earlier v1.1 or earlier]
+* [https://github.com/ekassos/swift-book-pdf/wiki/Fonts#v13-or-later v1.3 or later]
+* [https://github.com/ekassos/swift-book-pdf/wiki/Fonts#v12 v1.2]
+* [https://github.com/ekassos/swift-book-pdf/wiki/Fonts#v11-or-earlier v1.1 or earlier]
 
 === v1.3 or later ===
 Starting with v1.3 and later, swift-book-pdf offers more flexibility with many default font options. Make sure that at least one font from each of the following categories is available to LuaTeX, or [https://github.com/ekassos/swift-book-pdf/wiki/Fonts#specify-your-preferred-fonts specify a custom font]. swift-book-pdf will check if fonts are available for typesetting in the following order:
