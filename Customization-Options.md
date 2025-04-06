@@ -13,6 +13,7 @@ In this case, the PDF will be saved at `/path/to/output/directory/swift_book.pdf
 ```
 swift_book_pdf /path/to/output.pdf
 ```
+***
 
 ### Input path &nbsp; ![Static Badge](https://img.shields.io/badge/v1.4_and_later-blue?style=flat)
 
@@ -20,6 +21,7 @@ Use the `--input-path`/`-i` option to specify a path to the root of a local copy
 ```
 swift_book_pdf -i /path/to/swift-book/
 ```
+***
 
 ### Custom Fonts &nbsp; ![Static Badge](https://img.shields.io/badge/v1.2_and_later-blue?style=flat)
 swift-book-pdf requires a set of fonts to typeset *The Swift Programming Language* book. You can use any of the available [default options](https://github.com/ekassos/swift-book-pdf/wiki/Fonts/), or specify your own fonts. If you don’t have access to any of the predefined fonts in a font category, or want to specify your own fonts, use the following CLI options to provide swift-book-pdf with the font name to use for a font category:
@@ -39,7 +41,7 @@ You can specify multiple custom Unicode fonts with the <code>--unicode</code> op
 > ```
 > swift_book_pdf --unicode "Noto Sans" --unicode "Noto Sans SC" --unicode "Noto Sans KR" --unicode "Noto Sans Thai"
 > ```
-
+***
 
 ### Rendering modes &nbsp; ![Static Badge](https://img.shields.io/badge/v1.0_and_later-blue?style=flat)
 `swift_book_pdf` supports two rendering modes:
@@ -52,6 +54,7 @@ Use the `--mode` option to set your preferred rendering option:
 ```
 swift_book_pdf /path/to/output.pdf --mode print
 ```
+***
 
 ### Appearance &nbsp; ![Static Badge](https://img.shields.io/badge/v1.4_and_later-blue?style=flat)
 `swift_book_pdf` renders *The Swift Programming Language* book in light mode by default. To render the book in dark mode, use the `--dark` flag.
@@ -59,6 +62,7 @@ swift_book_pdf /path/to/output.pdf --mode print
 ```
 swift_book_pdf --dark
 ```
+***
 
 ### Paper sizes &nbsp; ![Static Badge](https://img.shields.io/badge/v1.1_and_later-blue?style=flat)
 `swift_book_pdf` supports three paper sizes:
@@ -71,6 +75,7 @@ Use the `--paper` option to set your preferred paper size:
 ```
 swift_book_pdf --paper legal
 ```
+***
 
 ### Book Gutter &nbsp; ![Static Badge](https://img.shields.io/badge/v1.4_and_later-blue?style=flat)
 `swift_book_pdf` renders *The Swift Programming Language* book with a book gutter by default. To render the book without a gutter, use the `--no-gutter` flag. This flag also controls whether there is a difference in the header/footer design between odd and even pages.
@@ -78,6 +83,7 @@ swift_book_pdf --paper legal
 ```
 swift_book_pdf --no-gutter
 ```
+***
 
 ### Number of typesetting passes &nbsp; ![Static Badge](https://img.shields.io/badge/v1.0_and_later-blue?style=flat)
 This package uses LaTeX to typeset the TSPL book. LaTeX arranges page elements dynamically, so references added in the second pass may shift the page content, and alter the placement of headers and footers. To ensure everything is properly rendered, swift_book_pdf typesets the document four times.
@@ -93,4 +99,3 @@ swift_book_pdf /path/to/output.pdf --typesets 5
 > Do not decrease the number of typesets. Given the document's complexity (650+ pages with relative anchors), the extra typesets ensure proper rendering of headers and footers.
 >
 > **Always run at least two typesets.** Skipping this may break internal references to other sections.
-
