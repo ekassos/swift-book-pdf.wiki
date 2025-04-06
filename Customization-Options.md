@@ -1,7 +1,7 @@
 swift-book-pdf offers a range of options to customize your rendering of _The Swift Programming Language_ book.
 
-### Output path &nbsp; ![Static Badge](https://img.shields.io/badge/v1.0_and_later-blue?style=flat)
 
+### Output path &nbsp; ![Static Badge](https://img.shields.io/badge/v1.0_and_later-blue?style=flat)
 By default, swift-book-pdf will save the resulting PDF as `swift_book.pdf` in the directory it is called from.
 
 You can specify an output path where swift-book-pdf will save the resulting PDF:
@@ -13,23 +13,12 @@ In this case, the PDF will be saved at `/path/to/output/directory/swift_book.pdf
 ```
 swift_book_pdf /path/to/output.pdf
 ```
+
 ### Input path &nbsp; ![Static Badge](https://img.shields.io/badge/v1.4_and_later-blue?style=flat)
 
 Use the `--input-path`/`-i` option to specify a path to the root of a local copy of the swift-book [repository](https://github.com/swiftlang/swift-book). The path should point to the root, i.e. the directory containing the `TSPL.docc` directory. If not provided, the repository will be cloned from GitHub.
 ```
 swift_book_pdf -i /path/to/swift-book/
-```
-
-### Rendering modes &nbsp; ![Static Badge](https://img.shields.io/badge/v1.0_and_later-blue?style=flat)
-`swift_book_pdf` supports two rendering modes:
-
-1. `digital` (default): Best for browsing _The Swift Programming Language_ book as a PDF, the `digital` mode renders internal references and external links in blue hyperlinks.
-2. `print`: Best for reading through _The Swift Programming Language_ book in print, the `print` mode includes page numbers for all internal references and complete URLs in footnotes for external links.
-
-Use the `--mode` option to set your preferred rendering option:
-
-```
-swift_book_pdf /path/to/output.pdf --mode print
 ```
 
 ### Custom Fonts &nbsp; ![Static Badge](https://img.shields.io/badge/v1.2_and_later-blue?style=flat)
@@ -51,20 +40,25 @@ You can specify multiple custom Unicode fonts with the <code>--unicode</code> op
 > swift_book_pdf --unicode "Noto Sans" --unicode "Noto Sans SC" --unicode "Noto Sans KR" --unicode "Noto Sans Thai"
 > ```
 
+
+### Rendering modes &nbsp; ![Static Badge](https://img.shields.io/badge/v1.0_and_later-blue?style=flat)
+`swift_book_pdf` supports two rendering modes:
+
+1. `digital` (default): Best for browsing _The Swift Programming Language_ book as a PDF, the `digital` mode renders internal references and external links in blue hyperlinks.
+2. `print`: Best for reading through _The Swift Programming Language_ book in print, the `print` mode includes page numbers for all internal references and complete URLs in footnotes for external links.
+
+Use the `--mode` option to set your preferred rendering option:
+
+```
+swift_book_pdf /path/to/output.pdf --mode print
+```
+
 ### Appearance &nbsp; ![Static Badge](https://img.shields.io/badge/v1.4_and_later-blue?style=flat)
 `swift_book_pdf` renders *The Swift Programming Language* book in light mode by default. To render the book in dark mode, use the `--dark` flag.
 
 ```
 swift_book_pdf --dark
 ```
-
-### Book Gutter &nbsp; ![Static Badge](https://img.shields.io/badge/v1.4_and_later-blue?style=flat)
-`swift_book_pdf` renders *The Swift Programming Language* book with a book gutter by default. To render the book without a gutter, use the `--no-gutter` flag. This flag also controls whether there is a difference in the header/footer design between odd and even pages.
-
-```
-swift_book_pdf --no-gutter
-```
-
 
 ### Paper sizes &nbsp; ![Static Badge](https://img.shields.io/badge/v1.1_and_later-blue?style=flat)
 `swift_book_pdf` supports three paper sizes:
@@ -76,6 +70,13 @@ swift_book_pdf --no-gutter
 Use the `--paper` option to set your preferred paper size:
 ```
 swift_book_pdf --paper legal
+```
+
+### Book Gutter &nbsp; ![Static Badge](https://img.shields.io/badge/v1.4_and_later-blue?style=flat)
+`swift_book_pdf` renders *The Swift Programming Language* book with a book gutter by default. To render the book without a gutter, use the `--no-gutter` flag. This flag also controls whether there is a difference in the header/footer design between odd and even pages.
+
+```
+swift_book_pdf --no-gutter
 ```
 
 ### Number of typesetting passes &nbsp; ![Static Badge](https://img.shields.io/badge/v1.0_and_later-blue?style=flat)
