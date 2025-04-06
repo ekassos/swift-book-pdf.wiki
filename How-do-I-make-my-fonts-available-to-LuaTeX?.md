@@ -17,12 +17,12 @@ If a font isn't detected, running `luaotfload-tool --update --force` may help up
 ## Check if a font is available to LuaTeX
 If you would like to check that a font is available to LuaTeX, run the following command:
 
-### `luaotfload` v3.29 and later
+### `luaotfload` v3.29 or later
 ```
 luaotfload-tool --find="Your Font Name"
 ```
 
-### `luaotfload` v3.28 and earlier
+### `luaotfload` v3.28 or earlier
 There is a bug that affects `luaotfload`’s query mode in earlier versions. If you run the find command above, you might encounter error:
 ```
 ...4/texmf-dist/tex/luatex/luaotfload/luaotfload-arabic.lua:19: attempt to index a nil value (global 'node')
