@@ -36,4 +36,4 @@ You should aim to use luaotfload v3.29 or later, but in case you are unable to u
 22    -- local getnext = node.direct.getnext
 ```
 
-Place the file into a directory it and run the `luaotfload-tool` command in that directory. For more information, see [this issue](https://github.com/latex3/luaotfload/issues/290) on luaotfload’s repository.
+Place the file into a directory of your choice and run the `luaotfload-tool` command in that directory. For more information, see [this issue](https://github.com/latex3/luaotfload/issues/290) on luaotfload’s repository.
