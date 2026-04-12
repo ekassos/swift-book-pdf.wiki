@@ -6,18 +6,28 @@ All available customization options for `swift-book-pdf`, the PDF renderer for _
 ## Quick reference
 | Goal | Option | Usage / values |
 | --- | --- | --- |
+| |  |  |
+| **Input and output** |  |  |
 | Save the PDF somewhere else | `OUTPUT_PATH` | `swift-book-pdf /path/to/output.pdf` |
 | Use a local `swift-book` checkout | `-i`, `--input-path` | `-i /path/to/swift-book/` |
 | Build from a specific upstream branch or tag | `--source-ref` | `--source-ref swift-6.2-fcs` |
 | Build from a specific upstream commit | `--source-sha` | `--source-sha abc1234` |
+| |  |  |
+| **Layout and appearance** |  |  |
 | Switch between screen and print output | `--mode` | `digital`, `print` |
 | Change paper size | `--paper` | `letter`, `legal`, `a4` |
 | Render in dark mode | `--dark` | `swift-book-pdf --dark` |
 | Enable or disable the book gutter | `--gutter`, `--no-gutter` |  |
+| |  |  |
+| **Typography and fonts** |  |  |
 | Scale the typography | `--font-size` | `--font-size 10.5` |
 | Use custom fonts | `--main`, `--mono`, `--unicode`, `--emoji`, `--header-footer` | `--main "Minion Pro"` |
+| |  |  |
+| **Versioning and content** |  |  |
 | Override the detected Swift version | `--override-version` | `--override-version "6.2 beta 3"` |
 | Omit the generated legal notices chapter | `--dangerously-skip-legal-notices` |  |
+| |  |  |
+| **Advanced rendering** |  |  |
 | Increase the number of LaTeX passes | `--typesets` | `--typesets 5` |
 | Print debug logs while building | `--verbose` |  |
 
