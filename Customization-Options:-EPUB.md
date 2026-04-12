@@ -17,8 +17,8 @@ All available customization options for `swift-book-epub`, the EPUB renderer for
 | **Metadata** |  |  |
 | Override the detected Swift version | `--override-version` | `--override-version "6.2 beta 3"` |
 | Set Apple Books version metadata | `--ibooks-version` | `--ibooks-version 1.1` |
-| Set publisher metadata | `--publisher` | `--publisher "Publisher Name"` |
-| Set contributor metadata | `--contributor` | `--contributor "Contributor Name"` |
+| Set publisher metadata | `--publisher` | `--publisher "Publisher"` |
+| Set contributor metadata | `--contributor` | `--contributor "Contributor"` |
 | |  |  |
 | **Content and diagnostics** |  |  |
 | Omit the generated legal notices page | `--dangerously-skip-legal-notices` | |
@@ -122,14 +122,14 @@ This adds an OPF metadata entry in the form:
 Use `--publisher` to add a `dc:publisher` field to the EPUB metadata.
 
 ```sh
-swift-book-epub --publisher "Swift.org"
+swift-book-epub --publisher "Publisher Name"
 ```
 
 ### Contributor metadata &nbsp; ![Static Badge](https://img.shields.io/badge/v2.2_and_later-blue?style=flat)
 Use `--contributor` to add a `dc:contributor` field to the EPUB metadata.
 
 ```sh
-swift-book-epub --contributor "Open Source Contributors"
+swift-book-epub --contributor "Contributor Name"
 ```
 
 > [!NOTE]
