@@ -3,18 +3,26 @@ All available customization options for `swift-book-epub`, the EPUB renderer for
 ## Quick reference
 | Goal | Option | Usage / values |
 | --- | --- | --- |
+| |  |  |
+| **Input and output** |  |  |
 | Save the EPUB somewhere else | `OUTPUT_PATH` | `swift-book-epub /path/to/output.epub` |
-| Use a local `swift-book` checkout | `-i`, `--input-path` | `swift-book-epub -i /path/to/swift-book/` |
-| Build from a specific upstream branch or tag | `--source-ref` | `swift-book-epub --source-ref swift-6.2-fcs` |
-| Build from a specific upstream commit | `--source-sha` | `swift-book-epub --source-sha abc1234` |
-| Also save the generated cover art as PNG | `-e`, `--export-cover-image` | `swift-book-epub -e` |
-| Add a custom footer line to the cover | `--cover-footer-line` | `swift-book-epub --cover-footer-line "Beta"` |
-| Override the detected Swift version | `--override-version` | `swift-book-epub --override-version "6.2 beta 3"` |
-| Set Apple Books version metadata | `--ibooks-version` | `swift-book-epub --ibooks-version 1.1` |
-| Set publisher metadata | `--publisher` | `swift-book-epub --publisher "Swift.org"` |
-| Set contributor metadata | `--contributor` | `swift-book-epub --contributor "Open Source Contributors"` |
-| Omit the generated legal notices page | `--dangerously-skip-legal-notices` | `swift-book-epub --dangerously-skip-legal-notices` |
-| Print debug logs while building | `--verbose` | `swift-book-epub --verbose` |
+| Use a local `swift-book` checkout | `-i`, `--input-path` | `-i /path/to/swift-book/` |
+| Build from a specific upstream branch or tag | `--source-ref` | `--source-ref swift-6.2-fcs` |
+| Build from a specific upstream commit | `--source-sha` | `--source-sha abc1234` |
+| |  |  |
+| **Cover generation** |  |  |
+| Also save the generated cover art as PNG | `-e`, `--export-cover-image` | |
+| Add a custom footer line to the cover | `--cover-footer-line` | `--cover-footer-line "Beta"` |
+| |  |  |
+| **Metadata** |  |  |
+| Override the detected Swift version | `--override-version` | `--override-version "6.2 beta 3"` |
+| Set Apple Books version metadata | `--ibooks-version` | `--ibooks-version 1.1` |
+| Set publisher metadata | `--publisher` | `--publisher "Publisher Name"` |
+| Set contributor metadata | `--contributor` | `--contributor "Contributor Name"` |
+| |  |  |
+| **Content and diagnostics** |  |  |
+| Omit the generated legal notices page | `--dangerously-skip-legal-notices` | |
+| Print debug logs while building | `--verbose` | |
 
 ## Input and output
 
@@ -84,6 +92,8 @@ swift-book-epub --cover-footer-line "Beta"
 
 This affects both the embedded EPUB cover image and any separately exported cover image created with `--export-cover-image`.
 
+## Metadata
+
 ### Override version detection &nbsp; ![Static Badge](https://img.shields.io/badge/v2.2_and_later-blue?style=flat)
 By default, `swift-book-epub` reads the Swift version from the upstream table of contents. Use `--override-version` when that parsing fails or when you need to force a specific version string.
 
@@ -94,8 +104,6 @@ swift-book-epub --override-version "6.2 beta 3"
 For EPUB builds, the resolved version affects the generated book title and cover treatment. If the version string contains `beta`, `swift-book-epub` uses the beta cover template.
 
 If the version cannot be determined from the source and you do not provide `--override-version`, the build fails.
-
-## Metadata
 
 ### Apple Books version metadata &nbsp; ![Static Badge](https://img.shields.io/badge/v2.3_and_later-blue?style=flat)
 Use `--ibooks-version` to write Apple Books version metadata into the generated EPUB package:
