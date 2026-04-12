@@ -7,19 +7,19 @@ All available customization options for `swift-book-pdf`, the PDF renderer for _
 | Goal | Option | Usage / values |
 | --- | --- | --- |
 | Save the PDF somewhere else | `OUTPUT_PATH` | `swift-book-pdf /path/to/output.pdf` |
-| Use a local `swift-book` checkout | `-i`, `--input-path` | `swift-book-pdf -i /path/to/swift-book/` |
-| Build from a specific upstream branch or tag | `--source-ref` | `swift-book-pdf --source-ref swift-6.2-fcs` |
-| Build from a specific upstream commit | `--source-sha` | `swift-book-pdf --source-sha abc1234` |
+| Use a local `swift-book` checkout | `-i`, `--input-path` | `-i /path/to/swift-book/` |
+| Build from a specific upstream branch or tag | `--source-ref` | `--source-ref swift-6.2-fcs` |
+| Build from a specific upstream commit | `--source-sha` | `--source-sha abc1234` |
 | Switch between screen and print output | `--mode` | `digital`, `print` |
 | Change paper size | `--paper` | `letter`, `legal`, `a4` |
 | Render in dark mode | `--dark` | `swift-book-pdf --dark` |
-| Enable or disable the book gutter | `--gutter`, `--no-gutter` | `swift-book-pdf --no-gutter` |
-| Scale the typography | `--font-size` | `swift-book-pdf --font-size 10.5` |
-| Use custom fonts | `--main`, `--mono`, `--unicode`, `--emoji`, `--header-footer` | `swift-book-pdf --main "Minion Pro"` |
-| Override the detected Swift version | `--override-version` | `swift-book-pdf --override-version "6.2 beta 3"` |
-| Omit the generated legal notices chapter | `--dangerously-skip-legal-notices` | `swift-book-pdf --dangerously-skip-legal-notices` |
-| Increase the number of LaTeX passes | `--typesets` | `swift-book-pdf --typesets 5` |
-| Print debug logs while building | `--verbose` | `swift-book-pdf --verbose` |
+| Enable or disable the book gutter | `--gutter`, `--no-gutter` |  |
+| Scale the typography | `--font-size` | `--font-size 10.5` |
+| Use custom fonts | `--main`, `--mono`, `--unicode`, `--emoji`, `--header-footer` | `--main "Minion Pro"` |
+| Override the detected Swift version | `--override-version` | `--override-version "6.2 beta 3"` |
+| Omit the generated legal notices chapter | `--dangerously-skip-legal-notices` |  |
+| Increase the number of LaTeX passes | `--typesets` | `--typesets 5` |
+| Print debug logs while building | `--verbose` |  |
 
 ## Input and output
 
