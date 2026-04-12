@@ -4,13 +4,10 @@ All available customization options for `swift-book-pdf`, the PDF renderer for _
 > Starting with version 2.1, you can use either `swift-book-pdf` or `swift_book_pdf`. This page uses `swift-book-pdf` in examples.
 
 ## Quick reference
-
 | Goal | Option | Usage / values |
 | --- | --- | --- |
 | Save the PDF somewhere else | `OUTPUT_PATH` | `swift-book-pdf /path/to/output.pdf` |
 | Use a local `swift-book` checkout | `-i`, `--input-path` | `swift-book-pdf -i /path/to/swift-book/` |
-| Build from a specific tag or branch | `--source-ref` | `swift-book-pdf --source-ref main` |
-| Build from a specific commit | `--source-sha` | `swift-book-pdf --source-sha abc123` |
 | Switch between screen and print output | `--mode` | `digital`, `print` |
 | Change paper size | `--paper` | `letter`, `legal`, `a4` |
 | Render in dark mode | `--dark` | `swift-book-pdf --dark` |
@@ -18,9 +15,6 @@ All available customization options for `swift-book-pdf`, the PDF renderer for _
 | Scale the typography | `--font-size` | `swift-book-pdf --font-size 10.5` |
 | Use custom fonts | `--main`, `--mono`, `--unicode`, `--emoji`, `--header-footer` | `swift-book-pdf --main "Minion Pro"` |
 | Increase the number of LaTeX passes | `--typesets` | `swift-book-pdf --typesets 5` |
-| Override the version number | `--override-version` | `swift-book-pdf --override-version "6.1 beta"` |
-| Skip the legal notices chapter | `--dangerously-skip-legal-notices` | `swift-book-pdf --dangerously-skip-legal-notices` |
-| Enable verbose logging | `--verbose` | `swift-book-pdf --verbose` |
 
 ## Input and output
 
@@ -44,20 +38,6 @@ Use `--input-path` or `-i` to point swift-book-pdf to the root of a local copy o
 
 ```sh
 swift-book-pdf -i /path/to/swift-book/
-```
-
-### Source reference &nbsp; ![Static Badge](https://img.shields.io/badge/v2.2_and_later-blue?style=flat)
-Use `--source-ref` to build from a specific Git tag, branch, or ref in the swift-book repository. This is used when the repository is cloned at runtime (that is, when `--input-path` is not provided).
-
-```sh
-swift-book-pdf --source-ref main
-```
-
-### Source SHA &nbsp; ![Static Badge](https://img.shields.io/badge/v2.2_and_later-blue?style=flat)
-Use `--source-sha` to build from a specific Git commit SHA in the swift-book repository. Like `--source-ref`, this applies when the repository is cloned at runtime.
-
-```sh
-swift-book-pdf --source-sha 7a2b3c4
 ```
 
 ## Layout and appearance
@@ -159,29 +139,3 @@ swift-book-pdf --typesets 5
 > Do not decrease the number of typesets. Given the document's complexity, the extra passes help ensure stable references, headers, and footers.
 >
 > **Always run at least two typesets.** Skipping this may break internal references to other sections.
-
-### Version override &nbsp; ![Static Badge](https://img.shields.io/badge/v2.5_and_later-blue?style=flat)
-Use `--override-version` to set a custom version number for the generated PDF. By default, the version is determined automatically from the table of contents of the swift-book source. Include "beta" in the value for beta versions.
-
-```sh
-swift-book-pdf --override-version "6.1 beta"
-```
-
-### Legal notices &nbsp; ![Static Badge](https://img.shields.io/badge/v2.4_and_later-blue?style=flat)
-By default, swift-book-pdf generates an Acknowledgments chapter containing attribution, licensing, trademark, and non-affiliation disclosures.
-
-Use `--dangerously-skip-legal-notices` to omit this chapter:
-
-```sh
-swift-book-pdf --dangerously-skip-legal-notices
-```
-
-> [!CAUTION]
-> Omitting the legal notices chapter may remove attribution, licensing, trademark, and non-affiliation disclaimers that can be required for redistribution. Do not distribute or publish the output unless you have independently verified that all applicable legal obligations remain satisfied.
-
-### Verbose logging &nbsp; ![Static Badge](https://img.shields.io/badge/v1.0_and_later-blue?style=flat)
-Use `--verbose` to enable verbose logging output. This can be helpful for debugging or monitoring the build process.
-
-```sh
-swift-book-pdf --verbose
-```
