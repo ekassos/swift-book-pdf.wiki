@@ -13,7 +13,7 @@
 ## What’s swift-book-pdf?
 swift-book-pdf converts the DocC source of The Swift Programming Language into polished PDF and EPUB editions. It preserves the DocC rendering style, including internal references, external links, and code highlighting, making it ideal for offline reading or printing.
 
-
+You can read the latest version on [Apple Books](https://books.apple.com/us/book-series/swift-programming-series/id1887443754), download versioned EPUB and PDF archives from the [Swift Book Archive](https://github.com/ekassos/swift-book-archive), or make your own custom Swift Book edition with swift-book-pdf.
 
 ## Support Articles 
 ### [Customization Options](https://github.com/ekassos/swift-book-pdf/wiki/Customization-Options)
