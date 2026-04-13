@@ -11,7 +11,7 @@
 
 
 ## What’s swift-book-pdf?
-swift-book-pdf converts the DocC source of The Swift Programming Language into a print-ready PDF. It preserves the DocC rendering style, including internal references, external links, and code highlighting, making it ideal for offline reading or printing.
+swift-book-pdf converts the DocC source of The Swift Programming Language into polished PDF and EPUB editions. It preserves the DocC rendering style, including internal references, external links, and code highlighting, making it ideal for offline reading or printing.
 
 
 
